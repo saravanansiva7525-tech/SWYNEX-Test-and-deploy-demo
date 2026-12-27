@@ -1,0 +1,8 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 rows load; Pending filter shows 10,"24 rows; 10 pending (server and demo)",PASS,evidence/demo-T01-pending.png
+T02,Missing or empty input,Empty search shows a message; empty POST returns 400,"Message shown (server and demo); HTTP 400 (server only)",PASS,evidence/demo-T02-empty.png; evidence/unit-test-log.txt
+T03,Constraint violation: viewer changes status,Buttons disabled; HTTP 403,"Buttons disabled; HTTP 403 (server and demo)",PASS,evidence/demo-T03-viewer.png
+T04,Recruiter review action,pending changes to open,"Row shows open (server and demo)",PASS,evidence/demo-T04-update.png
+T05,Constraint violation: reopen closed,HTTP 409,HTTP 409 (server and demo),PASS,evidence/e2e-log.txt
+T06,Mobile layout 390px,No sideways page scroll,"Page width within 390px (server and demo)",PASS,evidence/demo-T06-mobile.png
+T07,Unsafe application_id (A/B or =1+1),HTTP 422,HTTP 422 (server only),PASS,evidence/unit-test-log.txt

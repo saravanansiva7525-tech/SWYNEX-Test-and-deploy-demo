@@ -1,0 +1,18 @@
+PASS [server] T01 loads 24 rows
+PASS [server] T01 pending filter shows 10
+PASS [server] T02 empty result message
+PASS [server] T03 viewer buttons disabled
+PASS [server] T03 viewer PATCH returns 403
+PASS [server] T04 recruiter moves pending to open
+PASS [server] T05 closed cannot reopen (409)
+PASS [server] T06 no sideways scroll at 390px
+PASS [server] no JavaScript errors
+PASS [demo] T01 loads 24 rows
+PASS [demo] T01 pending filter shows 10
+PASS [demo] T02 empty result message
+PASS [demo] T03 viewer buttons disabled
+PASS [demo] T03 viewer PATCH returns 403
+PASS [demo] T04 recruiter moves pending to open
+PASS [demo] T05 closed cannot reopen (409)
+PASS [demo] T06 no sideways scroll at 390px
+PASS [demo] no JavaScript errors
